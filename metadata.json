@@ -1,0 +1,8 @@
+{
+  "name": "RupeeOS",
+  "description": "Personal finance OS for Indian banks, NPCI/UPI, GPay, and credit cards with regex SMS/WhatsApp extraction, password-protected PDF statement parsing, AES-256 local encryption, and Jetpack Compose Android modules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
